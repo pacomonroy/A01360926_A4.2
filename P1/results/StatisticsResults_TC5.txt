@@ -1,0 +1,8 @@
+Archivo: TC5.txt
+Conteo: 307
+Media: 241.49511400651465
+Mediana: 241.0
+Moda: 393.0 (Múltiples)
+Desv. Estándar (Poblacional): 145.46484786056646
+Varianza (Poblacional): 21160.021963097748
+Tiempo: 0.000448 seg

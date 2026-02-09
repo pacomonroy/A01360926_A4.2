@@ -1,0 +1,8 @@
+Archivo: TC1.txt
+Conteo: 400
+Media: 242.32
+Mediana: 239.5
+Moda: 393.0 (Múltiples)
+Desv. Estándar (Poblacional): 145.25810683056557
+Varianza (Poblacional): 21099.917599999997
+Tiempo: 0.000472 seg

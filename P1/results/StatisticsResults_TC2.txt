@@ -1,0 +1,8 @@
+Archivo: TC2.txt
+Conteo: 1977
+Media: 250.7840161861406
+Mediana: 247.0
+Moda: 230.0
+Desv. Estándar (Poblacional): 144.17131868884059
+Varianza (Poblacional): 20785.369132479238
+Tiempo: 0.001403 seg

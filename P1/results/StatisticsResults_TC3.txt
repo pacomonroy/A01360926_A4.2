@@ -1,0 +1,8 @@
+Archivo: TC3.txt
+Conteo: 12624
+Media: 249.77621989860583
+Mediana: 249.0
+Moda: 94.0
+Desv. Estándar (Poblacional): 145.31784980917962
+Varianza (Poblacional): 21117.27747316329
+Tiempo: 0.006966 seg
